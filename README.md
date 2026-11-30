@@ -32,6 +32,10 @@ Both sub-applications seed the same accounts:
 
 The five numbered student accounts are included for multiplayer/Live Arena testing. New registrations are also created as Students.
 
+## Running the subapps
+
+Optional: Open WArena.sln in Visual Studio or Rider to load the .NET projects. The React SPA is started separately using the commands below.
+
 ## Subapp 1 — MVC
 
 ```bash
@@ -85,6 +89,8 @@ Open `http://localhost:5173`.
 
 `npm run build` is included so build errors are caught before submission.
 
+*In order to test Live Arena, open a private tab and/or other browsers to log into different accounts. Only Teachers or Admins can create a Live Arena room.
+
 ## Main functionality
 
 - Admin, Teacher and Student roles.
@@ -103,10 +109,6 @@ Open `http://localhost:5173`.
 ## Database reset during development
 
 The MVP uses `EnsureCreatedAsync()` rather than migrations to keep examiner setup small. If the entity model changes during development, stop the app, delete the relevant `.db` file, and start the app again.
-
-## Documentation
-
-See [`DOCUMENTATION.md`](DOCUMENTATION.md) for the project report draft, architecture, traceability matrix, security/testing notes and AI usage.
 
 
 ## Account management
